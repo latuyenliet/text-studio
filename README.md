@@ -2,7 +2,8 @@
 
 **A lightweight, browser-based Unicode text formatter for Vietnamese social media posts.**
 
-- **Website:** https://text.qtdliennghia.com
+- **Website:** https://latuyenliet.github.io/text-studio/
+- **Custom short URL:** https://text.qtdliennghia.com (Cloudflare redirect)
 - **Repository:** https://github.com/latuyenliet/text-studio
 - **Interface:** Vietnamese
 - **Technology:** Standalone HTML, CSS and JavaScript. No backend or build framework is required.
@@ -99,9 +100,14 @@ Open `index.html` in a modern browser. No installation or build step is required
 
 ## Deployment
 
-A GitHub Actions workflow combines and decompresses the source, then publishes it to GitHub Pages when changes are pushed to `main`. The published site uses the custom domain in `CNAME`.
+GitHub Actions combines and decompresses the source, then publishes `index.html` to GitHub Pages on pushes to `main`.
 
-In **Repository Settings → Pages**, set **Build and deployment → Source** to **GitHub Actions**. The domain's DNS must point to GitHub Pages and HTTPS must be enabled after DNS verification.
+- GitHub Pages URL: https://latuyenliet.github.io/text-studio/
+- Optional short URL: https://text.qtdliennghia.com
+
+The short URL is intended to use a Cloudflare Redirect Rule to forward visitors to the GitHub Pages URL. It is not configured as a GitHub Pages custom domain. In Cloudflare, proxy the `text` CNAME record and create a redirect from `https://text.qtdliennghia.com/*` to `https://latuyenliet.github.io/text-studio/${1}`.
+
+In **Repository Settings → Pages**, set **Build and deployment → Source** to **GitHub Actions**. No custom domain needs to be entered in GitHub Pages for the redirect approach.
 
 ## License
 
