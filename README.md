@@ -2,7 +2,7 @@
 
 **A lightweight, browser-based Unicode text formatter for Vietnamese social media posts.**
 
-- Website: https://teststudio.qtdliennghia.com
+- Website: https://text.qtdliennghia.com
 - Repository: https://github.com/latuyenliet/text-studio
 - Language: Vietnamese interface
 - Runtime: plain HTML, CSS and JavaScript; no framework or backend required
