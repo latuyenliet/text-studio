@@ -43,7 +43,7 @@ Khi bắt đầu chu kỳ bằng phím mũi tên xuống, kiểu đầu tiên l�
 
 ### Chạy cục bộ
 
-Tải `index.html` từ repository và mở bằng trình duyệt hiện đại. Ứng dụng không cần bước cài đặt hay build.
+Mã nguồn ứng dụng được lưu nén tại `src/app.html.gz`. Giải nén tệp này thành `index.html`, sau đó mở bằng trình duyệt hiện đại. Không cần cài đặt hay build ứng dụng.
 
 ## English
 
@@ -81,13 +81,13 @@ The first downward step applies **Bold**. Starting upward restores **Normal text
 
 ### Run locally
 
-Download `index.html` from this repository and open it in a modern browser. No installation or build step is required.
+The application source is stored in compressed form at `src/app.html.gz`. Decompress it to `index.html`, then open it in a modern browser. No application installation or build step is required.
 
 ---
 
 ## Deployment
 
-The repository is configured for GitHub Pages through GitHub Actions. The published site uses the custom domain listed in `CNAME`. DNS for that domain must point to GitHub Pages, and **Settings → Pages → Build and deployment → Source** must be set to **GitHub Actions**.
+GitHub Actions expands the compressed HTML and publishes it through GitHub Pages. The published site uses the custom domain in `CNAME`. DNS must point to GitHub Pages, and **Settings → Pages → Build and deployment → Source** must be set to **GitHub Actions**.
 
 ## License
 
